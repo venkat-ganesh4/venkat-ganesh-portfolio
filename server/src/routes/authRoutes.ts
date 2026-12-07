@@ -21,7 +21,7 @@ const loginSchema = z.object({
 const cookieOptions = {
   httpOnly: true,
   secure: process.env.NODE_ENV === "production",
-  sameSite: "lax" as const,
+  sameSite: (process.env.NODE_ENV === "production" ? "none" : "lax") as "none" | "lax",
   path: "/",
 };
 
@@ -103,3 +103,4 @@ router.get("/me", requireAdmin, async (req, res) => {
 });
 
 export default router;
+
