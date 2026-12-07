@@ -19,7 +19,7 @@ export default function HobbyDetailsPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/hobbies")
+    fetch("https://venkat-ganesh-api.onrender.com/api/hobbies")
       .then((res) => res.json())
       .then((data) => {
         const found = (data.hobbies || []).find((item: Hobby) => item.slug === slug);

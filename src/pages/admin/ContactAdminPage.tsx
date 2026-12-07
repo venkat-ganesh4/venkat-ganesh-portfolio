@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import "./admin.css";
 
-const API = "http://localhost:5000/api/admin/contact";
+const API = "https://venkat-ganesh-api.onrender.com/api/admin/contact";
 
 type ContactItem = {
   id: string;

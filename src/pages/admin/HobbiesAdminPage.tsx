@@ -29,7 +29,7 @@ const emptyHobby: Hobby = {
   sortOrder: 0,
 };
 
-const API = "http://localhost:5000/api/admin/hobbies";
+const API = "https://venkat-ganesh-api.onrender.com/api/admin/hobbies";
 
 function slugify(value: string) {
   return value

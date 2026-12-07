@@ -31,7 +31,7 @@ export default function ThoughtsPage() {
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
 
-  const API = "http://localhost:5000/api";
+  const API = "https://venkat-ganesh-api.onrender.com/api";
 
   // Fetch published personal thoughts
   async function loadMyThoughts() {

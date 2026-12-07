@@ -19,7 +19,7 @@ interface Project {
   sortOrder: number;
 }
 
-const API = "http://localhost:5000/api/projects";
+const API = "https://venkat-ganesh-api.onrender.com/api/projects";
 
 export default function ProjectsPage() {
   const [projects, setProjects] = useState<Project[]>([]);

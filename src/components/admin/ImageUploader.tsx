@@ -24,7 +24,7 @@ export default function ImageUploader({
       formData.append("image", file);
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/uploads/image",
+        "https://venkat-ganesh-api.onrender.com/api/admin/uploads/image",
         {
           method: "POST",
           credentials: "include",

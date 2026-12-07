@@ -16,7 +16,7 @@ export default function HobbiesPage() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/hobbies")
+    fetch("https://venkat-ganesh-api.onrender.com/api/hobbies")
       .then((res) => res.json())
       .then((data) => setHobbies(data.hobbies || []))
       .catch(() => setHobbies([]))

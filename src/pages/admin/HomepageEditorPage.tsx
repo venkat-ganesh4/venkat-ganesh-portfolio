@@ -189,7 +189,7 @@ export default function HomepageEditorPage() {
   useEffect(() => {
     async function loadContent() {
       try {
-        const session = await fetch("http://localhost:5000/api/admin/me", {
+        const session = await fetch("https://venkat-ganesh-api.onrender.com/api/admin/me", {
           credentials: "include",
         });
 
@@ -199,7 +199,7 @@ export default function HomepageEditorPage() {
         }
 
         const response = await fetch(
-          "http://localhost:5000/api/admin/settings",
+          "https://venkat-ganesh-api.onrender.com/api/admin/settings",
           { credentials: "include" }
         );
 
@@ -295,7 +295,7 @@ export default function HomepageEditorPage() {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/settings/homepage",
+        "https://venkat-ganesh-api.onrender.com/api/admin/settings/homepage",
         {
           method: "PUT",
           headers: { "Content-Type": "application/json" },

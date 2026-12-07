@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/analytics/events";
+const API_URL = "https://venkat-ganesh-api.onrender.com/api/analytics/events";
 
 type AnalyticsEventType =
   | "page_view"

@@ -11,7 +11,7 @@ pdfjs.GlobalWorkerOptions.workerSrc = new URL(
   import.meta.url
 ).toString();
 
-const API = "http://localhost:5000/api/resume";
+const API = "https://venkat-ganesh-api.onrender.com/api/resume";
 
 type ResumeData = {
   pageTitle: string;

@@ -2,7 +2,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import ImageUploader from "../../components/admin/ImageUploader";
 import "./about-admin.css";
 
-const ADMIN_API = "http://localhost:5000/api/admin/about";
+const ADMIN_API = "https://venkat-ganesh-api.onrender.com/api/admin/about";
 
 interface AboutContent {
   pageTitle: string;

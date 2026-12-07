@@ -17,7 +17,7 @@ type SkillCategory = {
   skills: Skill[];
 };
 
-const API = "http://localhost:5000/api/admin/skills";
+const API = "https://venkat-ganesh-api.onrender.com/api/admin/skills";
 
 export default function SkillsAdminPage() {
   const [categories, setCategories] = useState<SkillCategory[]>([]);

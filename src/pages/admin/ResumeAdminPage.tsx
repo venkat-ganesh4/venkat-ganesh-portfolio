@@ -2,8 +2,8 @@
 import "./ResumeAdminPage.css";
 import { useEffect, useState } from "react";
 
-const ADMIN_API = "http://localhost:5000/api/admin/resume";
-const UPLOAD_API = "http://localhost:5000/api/admin/uploads/media";
+const ADMIN_API = "https://venkat-ganesh-api.onrender.com/api/admin/resume";
+const UPLOAD_API = "https://venkat-ganesh-api.onrender.com/api/admin/uploads/media";
 
 type ResumeData = {
   pageTitle: string;

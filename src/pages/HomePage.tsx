@@ -6,7 +6,7 @@ import type { HomePageContent } from '../types/homepage';
 import ProfileImage from '../components/ProfileImage';
 import './HomePage.css';
 
-const API = 'http://localhost:5000/api';
+const API = 'https://venkat-ganesh-api.onrender.com/api';
 
 type Project = {
   id: string;

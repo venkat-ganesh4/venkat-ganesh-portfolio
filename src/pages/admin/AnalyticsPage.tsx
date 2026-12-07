@@ -18,7 +18,7 @@ type AnalyticsData = {
   trafficSources: { source: string | null; events: number }[];
 };
 
-const API = "http://localhost:5000/api/admin/analytics/overview";
+const API = "https://venkat-ganesh-api.onrender.com/api/admin/analytics/overview";
 
 export default function AnalyticsPage() {
   const [days, setDays] = useState(7);

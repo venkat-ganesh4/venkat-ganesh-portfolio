@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import "./visitor-thoughts-admin.css";
 
-const API = "http://localhost:5000/api/admin/visitor-thoughts";
+const API = "https://venkat-ganesh-api.onrender.com/api/admin/visitor-thoughts";
 
 interface VisitorThought {
   id: string;

@@ -9,7 +9,7 @@ export default function AdminDashboardPage() {
   useEffect(() => {
     async function verifySession() {
       try {
-        const response = await fetch("http://localhost:5000/api/admin/me", {
+        const response = await fetch("https://venkat-ganesh-api.onrender.com/api/admin/me", {
           credentials: "include",
         });
 
@@ -29,7 +29,7 @@ export default function AdminDashboardPage() {
 
   async function handleLogout() {
     try {
-      await fetch("http://localhost:5000/api/admin/logout", {
+      await fetch("https://venkat-ganesh-api.onrender.com/api/admin/logout", {
         method: "POST",
         credentials: "include",
       });

@@ -2,7 +2,7 @@ import ImageUploader from "../../components/admin/ImageUploader";
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import "./projects-admin.css";
 
-const API = "http://localhost:5000/api/admin/projects";
+const API = "https://venkat-ganesh-api.onrender.com/api/admin/projects";
 
 interface Project {
   id: string;

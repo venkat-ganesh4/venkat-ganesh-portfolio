@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./about.css";
 
-const API = "http://localhost:5000/api/about";
+const API = "https://venkat-ganesh-api.onrender.com/api/about";
 
 interface AboutContent {
   pageTitle: string;

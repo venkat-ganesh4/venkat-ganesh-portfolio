@@ -54,7 +54,7 @@ export default function ExperiencePage() {
         setLoading(true);
         setError("");
 
-        const response = await fetch("http://localhost:5000/api/experience");
+        const response = await fetch("https://venkat-ganesh-api.onrender.com/api/experience");
 
         if (!response.ok) {
           throw new Error("Unable to load experience details.");
